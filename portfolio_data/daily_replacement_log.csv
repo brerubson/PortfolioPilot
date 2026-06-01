@@ -1,0 +1,15 @@
+Old_Ticker,New_Ticker,Company,Reason,Status,Rows
+EVR.L,CRDA.L,Croda International,Evraz suspended LSE March 2022 Russia sanctions,OK,1259
+BAE.L,BA.L,BAE Systems,Correct Yahoo Finance symbol is BA.L not BAE.L,OK,1260
+SGSN.L,HLMA.L,Halma,"SGE.L already in list, using Halma as replacement",OK,1260
+ICAG.L,IAG.L,International Airlines Group,Correct Yahoo Finance symbol is IAG.L not ICAG.L,OK,1255
+GVC.L,ENT.L,Entain,GVC Holdings renamed to Entain plc,OK,1260
+TED.L,DPLM.L,Diploma,Ted Baker delisted 2024 after administration,OK,1260
+CMB.L,CMCX.L,CMC Markets,CMB.L no data available on Yahoo Finance,OK,1260
+NBI.L,NBPE.L,NB Private Equity Partners,NBI.L no data available on Yahoo Finance,OK,1260
+DARK.L,DUKE.L,Duke Royalty,DARK.L no data available on Yahoo Finance,OK,1260
+HIOG.L,HBR.L,Harbour Energy,HIOG.L no data available on Yahoo Finance,OK,1197
+FCCN.L,FCIT.L,F&C Investment Trust,FCCN.L no data available on Yahoo Finance,OK,1260
+RWI.L,RWA.L,Robert Walters,RWI.L no data available on Yahoo Finance,OK,1260
+CLG.L,CCC.L,Computacenter,CLG.L no data available on Yahoo Finance,OK,1260
+HARL.L,ITRK.L,Intertek Group,"HARL.L no data available, HL.L delisted March 2025",OK,1260

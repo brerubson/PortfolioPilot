@@ -1,0 +1,28 @@
+{
+  "random_forest": {
+    "r2": -0.0192,
+    "rmse": 0.10921,
+    "directional_accuracy": 49.3,
+    "n_features": 11,
+    "top_feature": "lag_60_mean",
+    "top_feature_importance": 0.4673
+  },
+  "gru": {
+    "r2": 0.0067,
+    "rmse": 0.10782,
+    "directional_accuracy": 54.21,
+    "hidden_size": 64,
+    "num_layers": 2,
+    "epochs": 30,
+    "framework": "PyTorch 2.11.0"
+  },
+  "prophet": {
+    "r2": -0.4528,
+    "rmse": 0.13305,
+    "directional_accuracy": 61.62,
+    "stocks_forecasted": 99,
+    "evaluation_pairs": 99,
+    "return_clip": "+-15%",
+    "evaluation_method": "30-day cumulative return comparison"
+  }
+}

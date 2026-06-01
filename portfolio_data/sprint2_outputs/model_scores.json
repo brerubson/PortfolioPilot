@@ -1,0 +1,9 @@
+{
+  "best_model": "Max Sharpe (Moderate)",
+  "best_sharpe": 1.532,
+  "ftse_annual_return_%": 8.28,
+  "ftse_sharpe": 0.26,
+  "n_tickers": 99,
+  "training_start": "2021-04-06",
+  "training_end": "2025-09-18"
+}

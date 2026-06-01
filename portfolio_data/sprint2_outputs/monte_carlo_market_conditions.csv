@@ -1,0 +1,7 @@
+Horizon_Days,N_Simulations,Mean_Return_%,Median_Return_%,Volatility_%,VaR_5%,CVaR_5%,Best_Case_95th_%,Worst_Case_5th_%,Prob_Positive_%,Prob_Loss_10pct_%,Condition,Model,Period_Days
+30,1000,3.78,3.47,6.16,-6.03,-8.32,13.72,-6.03,72.9,0.9,Full Period (2021-2025),Max Sharpe,1106
+30,1000,2.76,2.4,5.95,-6.9,-9.12,12.46,-6.9,67.2,1.2,Bull Market (2021),Max Sharpe,187
+30,1000,1.07,1.01,6.95,-10.16,-12.79,12.03,-10.16,55.7,5.4,Bear Market (2022),Max Sharpe,250
+30,1000,4.99,4.91,5.9,-4.6,-7.23,14.6,-4.6,79.9,0.6,Mixed Recovery (H1 2023),Max Sharpe,124
+30,1000,3.99,3.78,5.13,-3.94,-6.16,12.35,-3.94,77.3,0.3,Bull Run (2023-2024),Max Sharpe,372
+30,1000,7.68,7.68,7.24,-3.85,-6.52,19.94,-3.85,85.0,0.7,Volatility (2025),Max Sharpe,173

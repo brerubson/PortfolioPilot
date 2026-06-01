@@ -1,0 +1,101 @@
+Ticker,Name,Sector,Industry,Currency
+AAL.L,Anglo American plc,Basic Materials,Other Industrial Metals & Mining,GBp
+ABDN.L,Aberdeen Group Plc,Financial Services,Asset Management,GBp
+ABF.L,Associated British Foods plc,Consumer Defensive,Packaged Foods,GBp
+ADM.L,Admiral Group plc,Financial Services,Insurance - Property & Casualty,GBp
+ANTO.L,Antofagasta plc,Basic Materials,Copper,GBp
+APAX.L,Apax Global Alpha Limited,Unknown,Unknown,GBp
+API.L,abrdn Property Income Trust Limited,Real Estate,REIT - Diversified,GBp
+AUTO.L,Autotrader Group plc,Communication Services,Internet Content & Information,GBp
+AV.L,Aviva plc,Financial Services,Insurance - Diversified,GBp
+AZN.L,AstraZeneca PLC,Healthcare,Drug Manufacturers - General,GBp
+BA.L,BAE Systems plc,Industrials,Aerospace & Defense,GBp
+BAB.L,Babcock International Group PLC,Industrials,Engineering & Construction,GBp
+BARC.L,Barclays PLC,Financial Services,Banks - Diversified,GBp
+BATS.L,British American Tobacco p.l.c.,Consumer Defensive,Tobacco,GBp
+BBOX.L,Tritax Big Box Ord,Unknown,Unknown,GBp
+BEZ.L,Beazley plc,Financial Services,Insurance - Specialty,GBp
+BLND.L,British Land Company PLC,Real Estate,REIT - Diversified,GBp
+BOWL.L,Hollywood Bowl Group plc,Consumer Cyclical,Leisure,GBp
+BP.L,BP p.l.c.,Energy,Oil & Gas Integrated,GBp
+CCC.L,Computacenter plc,Technology,Information Technology Services,GBp
+CHAR.L,Chariot Limited,Energy,Oil & Gas E&P,GBp
+CHG.L,Chemring Group PLC,Industrials,Aerospace & Defense,GBp
+CMCX.L,CMC Markets Plc,Financial Services,Capital Markets,GBp
+CNA.L,Centrica plc,Utilities,Utilities - Independent Power Producers,GBp
+CRDA.L,Croda International Plc,Basic Materials,Specialty Chemicals,GBp
+CREI.L,Custodian Property Income REIT Ord,Unknown,Unknown,GBp
+CRH.L,CRH plc,Basic Materials,Building Materials,GBp
+CTEC.L,Convatec Group PLC,Healthcare,Medical Instruments & Supplies,GBp
+DGE.L,Diageo plc,Consumer Defensive,Beverages - Wineries & Distilleries,GBp
+DPLM.L,Diploma PLC,Industrials,Industrial Distribution,GBp
+DRX.L,Drax Group plc,Utilities,Utilities - Renewable,GBp
+DUKE.L,Duke Capital Limited,Financial Services,Asset Management,GBp
+EGL.L,Ecofin Global Utilities & Infra Ord,Unknown,Unknown,GBp
+EKF.L,EKF Diagnostics Holdings plc,Healthcare,Medical Devices,GBp
+ENQ.L,EnQuest PLC,Energy,Oil & Gas E&P,GBp
+ENT.L,Entain Plc,Consumer Cyclical,Gambling,GBp
+EXPN.L,Experian plc,Industrials,Consulting Services,GBp
+FCIT.L,F&C Investment Trust Ord,Unknown,Unknown,GBp
+FERG.L,Ferguson Enterprises Inc.,Industrials,Industrial Distribution,GBp
+FNX.L,Fonix Plc,Technology,Software - Infrastructure,GBp
+GAW.L,Games Workshop Group PLC,Consumer Cyclical,Leisure,GBp
+GSK.L,GSK plc,Healthcare,Drug Manufacturers - General,GBp
+HBR.L,Harbour Energy plc,Energy,Oil & Gas E&P,GBp
+HCM.L,HUTCHMED (China) Limited,Healthcare,Drug Manufacturers - Specialty & Generic,GBp
+HGT.L,HgCapital Trust Ord,Unknown,Unknown,GBp
+HIK.L,Hikma Pharmaceuticals PLC,Healthcare,Drug Manufacturers - Specialty & Generic,GBp
+HLMA.L,Halma plc,Industrials,Conglomerates,GBp
+HSBA.L,HSBC Holdings plc,Financial Services,Banks - Diversified,GBp
+IAG.L,International Consolidated Airlines Group S.A.,Industrials,Airlines,GBp
+IHG.L,InterContinental Hotels Group PLC,Consumer Cyclical,Lodging,USD
+III.L,3i Group Ord,Financial Services,Asset Management,GBp
+IMB.L,Imperial Brands PLC,Consumer Defensive,Tobacco,GBp
+IMI.L,IMI plc,Industrials,Specialty Industrial Machinery,GBp
+INF.L,Informa plc,Communication Services,Publishing,GBp
+ITRK.L,Intertek Group plc,Industrials,Specialty Business Services,GBp
+JD.L,JD Sports Fashion Plc,Consumer Cyclical,Apparel Retail,GBp
+JUP.L,Jupiter Fund Management Plc,Financial Services,Asset Management,GBp
+LAND.L,Land Securities Group Plc,Real Estate,REIT - Diversified,GBp
+LGEN.L,Legal & General Group Plc,Financial Services,Asset Management,GBp
+LLOY.L,Lloyds Banking Group plc,Financial Services,Banks - Regional,GBp
+MCB.L,McBride plc,Consumer Defensive,Household & Personal Products,GBp
+MKS.L,Marks and Spencer Group plc,Consumer Cyclical,Department Stores,GBp
+MNDI.L,Mondi plc,Basic Materials,Paper & Paper Products,GBp
+MNG.L,M&G plc,Financial Services,Asset Management,GBp
+NBPE.L,NB Private Equity Partners Limited,Financial Services,Asset Management,GBp
+NG.L,National Grid plc,Utilities,Utilities - Regulated Electric,GBp
+NWG.L,NatWest Group plc,Financial Services,Banks - Regional,GBp
+NXT.L,NEXT plc,Consumer Cyclical,Apparel Retail,GBp
+OCDO.L,Ocado Group plc,Consumer Defensive,Grocery Stores,GBp
+OSB.L,OSB Group Plc,Financial Services,Mortgage Finance,GBp
+PAY.L,PayPoint plc,Technology,Software - Infrastructure,GBp
+PCTN.L,Picton Property Income Limited,Real Estate,REIT - Diversified,GBp
+PETS.L,Pets at Home Group Plc,Consumer Cyclical,Specialty Retail,GBp
+PRU.L,Prudential plc,Financial Services,Insurance - Life,GBp
+RIO.L,Rio Tinto Group,Basic Materials,Other Industrial Metals & Mining,GBp
+RKH.L,Rockhopper Exploration plc,Energy,Oil & Gas E&P,GBp
+RR.L,Rolls-Royce Holdings plc,Industrials,Aerospace & Defense,GBp
+RWA.L,Robert Walters plc,Industrials,Staffing & Employment Services,GBp
+SAFE.L,Safestore Holdings Plc,Real Estate,REIT - Industrial,GBp
+SAGE.L,Schroder Global Equity Active UCITS ETF Accumulation USD,Unknown,Unknown,USD
+SGE.L,The Sage Group plc,Technology,Software - Application,GBp
+SGRO.L,SEGRO Plc,Real Estate,REIT - Industrial,GBp
+SHEL.L,Shell plc,Energy,Oil & Gas Integrated,GBp
+SHOE.L,Shoe Zone plc,Consumer Cyclical,Apparel Retail,GBp
+SMT.L,Scottish Mortgage Ord,Unknown,Unknown,GBp
+SOU.L,Sound Energy plc,Energy,Oil & Gas E&P,GBp
+SPX.L,Spirax Group plc,Industrials,Specialty Industrial Machinery,GBp
+SSE.L,SSE plc,Utilities,Utilities - Diversified,GBp
+STAN.L,Standard Chartered PLC,Financial Services,Banks - Diversified,GBp
+SUPR.L,Supermarket Income REIT plc,Real Estate,REIT - Retail,GBp
+SVT.L,Severn Trent PLC,Utilities,Utilities - Regulated Water,GBp
+TLW.L,Tullow Oil plc,Energy,Oil & Gas E&P,GBp
+TRI.L,Trifast plc,Industrials,Tools & Accessories,GBp
+TSCO.L,Tesco PLC,Consumer Defensive,Grocery Stores,GBp
+ULVR.L,Unilever PLC,Consumer Defensive,Household & Personal Products,GBp
+UU.L,United Utilities Group PLC,Utilities,Utilities - Regulated Water,GBp
+VCT.L,Victrex plc,Basic Materials,Specialty Chemicals,GBp
+WEIR.L,The Weir Group PLC,Industrials,Specialty Industrial Machinery,GBp
+WPP.L,WPP plc,Communication Services,Advertising Agencies,GBp
+WTB.L,Whitbread plc,Consumer Cyclical,Lodging,GBp

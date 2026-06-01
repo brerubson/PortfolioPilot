@@ -1,0 +1,4 @@
+Horizon_Days,N_Simulations,Mean_Return_%,Median_Return_%,Volatility_%,VaR_5%,CVaR_5%,Best_Case_95th_%,Worst_Case_5th_%,Prob_Positive_%,Prob_Loss_10pct_%,Condition,Model
+30,1000,3.78,3.47,6.16,-6.03,-8.32,13.72,-6.03,72.9,0.9,Full Period (2021-2025),Max Sharpe
+60,1000,7.9,7.33,9.08,-6.68,-9.43,23.39,-6.68,81.1,1.5,Full Period (2021-2025),Max Sharpe
+90,1000,11.9,11.23,11.25,-6.06,-9.61,30.92,-6.06,86.9,1.5,Full Period (2021-2025),Max Sharpe

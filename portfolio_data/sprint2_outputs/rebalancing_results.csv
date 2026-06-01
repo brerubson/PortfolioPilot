@@ -1,0 +1,13 @@
+Model,Annual_Return_%,Annual_Volatility_%,Sharpe_Ratio,Sortino_Ratio,VaR_5%,Max_Drawdown_%,Beta,Alpha_%,Rebalancing,Profile,Model_Name
+Mean-Variance (Moderate),38.47,23.57,1.42,2.065,-0.0204,-19.21,1.037,30.0673,Buy and Hold,Moderate,MVO
+run_mvo (Moderate),39.55,24.21,1.427,2.067,-0.0214,-20.43,1.058,31.0757,Weekly,Moderate,MVO
+run_mvo (Moderate),38.49,23.81,1.407,2.035,-0.021,-20.37,1.0531,30.0355,Monthly,Moderate,MVO
+run_mvo (Moderate),3.75,29.79,-0.042,-0.065,-0.0302,-55.92,1.1404,-4.9974,Yearly,Moderate,MVO
+Max Sharpe (Moderate),30.81,16.84,1.532,2.121,-0.0155,-12.54,0.8811,22.9186,Buy and Hold,Moderate,MaxSharpe
+run_max_sharpe (Moderate),30.72,16.81,1.53,2.115,-0.0156,-11.85,0.8815,22.8236,Weekly,Moderate,MaxSharpe
+run_max_sharpe (Moderate),30.46,16.66,1.528,2.086,-0.0155,-12.3,0.8912,22.5333,Monthly,Moderate,MaxSharpe
+run_max_sharpe (Moderate),3.74,14.68,-0.086,-0.121,-0.0145,-22.96,0.8773,-4.1416,Yearly,Moderate,MaxSharpe
+Black-Litterman (Moderate),32.47,18.41,1.492,2.114,-0.017,-12.24,0.8858,24.5581,Buy and Hold,Moderate,BL
+run_black_litterman (Moderate),31.98,18.15,1.486,2.102,-0.017,-12.01,0.8715,24.1199,Weekly,Moderate,BL
+run_black_litterman (Moderate),31.93,17.99,1.497,2.108,-0.0169,-11.82,0.8808,24.039,Monthly,Moderate,BL
+run_black_litterman (Moderate),2.98,15.14,-0.134,-0.19,-0.0152,-25.54,0.8461,-4.8029,Yearly,Moderate,BL

@@ -1,0 +1,4 @@
+Old_Ticker,New_Ticker,Company,Reason,Status,Rows
+EVR.L,CRDA.L,Croda International,Evraz suspended LSE March 2022 Russia sanctions,OK,2265
+BAE.L,BA.L,BAE Systems,Correct Yahoo Finance symbol is BA.L not BAE.L,OK,2265
+SGSN.L,HLMA.L,Halma,"SGE.L already in list, using Halma as replacement",OK,2265
